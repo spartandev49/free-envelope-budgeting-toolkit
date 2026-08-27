@@ -1,0 +1,4 @@
+Debt,Balance,APR,Minimum payment,Extra payment,Strategy rank,Next due date,Autopay verified,Notes
+Credit card A,2400,24.99,75,225,1,2026-09-10,Yes,Example only
+Personal loan,6800,11.50,210,0,2,2026-09-15,Yes,
+Student loan,12500,5.25,145,0,3,2026-09-20,No,

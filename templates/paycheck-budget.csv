@@ -1,0 +1,7 @@
+Paycheck date,Paycheck amount,Item,Due date,Envelope amount,Funded,Notes
+2026-09-04,2000,Rent or mortgage,2026-09-05,1400,No,
+2026-09-04,2000,Groceries until next payday,2026-09-18,300,No,
+2026-09-04,2000,Transportation until next payday,2026-09-18,150,No,
+2026-09-04,2000,Utilities,2026-09-12,100,No,
+2026-09-04,2000,Emergency buffer,2026-09-18,50,No,
+2026-09-04,2000,Unassigned,2026-09-18,0,No,Paycheck amount minus envelope amounts should equal zero

@@ -1,0 +1,13 @@
+Section,Envelope,Planned,Funded,Spent,Remaining,Notes
+Income,Take-home pay,4000,4000,0,4000,Use money already received
+Bills,Housing,1400,1400,1400,0,
+Bills,Utilities,250,250,225,25,
+Bills,Insurance,180,180,180,0,
+Essentials,Groceries,600,600,420,180,
+Essentials,Transportation,300,300,205,95,
+Everyday,Personal spending,200,200,120,80,
+True expenses,Car maintenance,125,125,0,125,Sinking fund
+True expenses,Annual subscriptions,45,45,0,45,Sinking fund
+Goals,Emergency buffer,500,500,0,500,
+Goals,Extra debt payment,400,400,400,0,
+Planning check,Available to assign,0,0,0,0,Income minus planned envelopes should equal zero
